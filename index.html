@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chaînes de Hanches – Élégance & Originalité</title>
+  <style>
+    /* Style global */
+    body {
+      font-family: 'Open Sans', sans-serif;
+      margin: 0;
+      background-color: #fff;
+      color: #333;
+    }
+    h1, h2, h3 {
+      font-family: 'Playfair Display', serif;
+    }
+    a {
+      text-decoration: none;
+    }
+
+    /* Header */
+    header.hero {
+      background: url('chaine-hero.jpg') no-repeat center center/cover;
+      height: 100vh;
+      position: relative;
+      color: white;
+    }
+    header .overlay {
+      background: rgba(0,0,0,0.6);
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+    }
+    header h1 {
+      font-size: 3em;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.2em;
+      margin-bottom: 20px;
+    }
+    .cta {
+      background: gold;
+      color: black;
+      padding: 15px 30px;
+      margin: 10px;
+      font-weight: bold;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+    .cta:hover {
+      background: white;
+      color: gold;
+    }
+    .cta.secondary {
+      background: transparent;
+      border: 2px solid gold;
+      color: gold;
+    }
+
+    /* Navigation */
+    nav {
+      background: #111;
+      padding: 15px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: gold;
+    }
+
+    /* Sections */
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    section h2 {
+      color: black;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    /* Galerie produit */
+    .gallery {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .gallery img {
+      width: 250px;
+      border-radius: 10px;
+      transition: transform 0.3s;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    /* Tableau comparatif */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 30px;
+    }
+    table th, table td {
+      border: 1px solid #ccc;
+      padding: 12px;
+      text-align: center;
+    }
+    table th {
+      background: #111;
+      color: gold;
+    }
+
+    /* Avis clients */
+    .reviews {
+      margin-top: 30px;
+      text-align: center;
+    }
+    .reviews p {
+      font-style: italic;
+      margin: 10px 0;
+    }
+
+    /* Contact */
+    form {
+      display: flex;
+      flex-direction: column;
+      max-width: 500px;
+      margin: auto;
+    }
+    form input, form textarea, form button {
+      margin: 10px 0;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    form button {
+      background: gold;
+      color: black;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    form button:hover {
+      background: black;
+      color: gold;
+    }
+
+    /* Footer */
+    footer {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero / Accueil -->
+  <header class="hero">
+    <div class="overlay">
+      <h1>Chaînes de Hanches</h1>
+      <p>L’élégance qui se porte à la taille</p>
+      <a href="#produit" class="cta">Découvrir la collection</a>
+      <a href="#contact" class="cta secondary">Acheter maintenant</a>
+    </div>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#accueil">Accueil</a>
+    <a href="#produit">Produit</a>
+    <a href="#apropos">À propos</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Accueil -->
+  <section id="accueil">
+    <h2>Bienvenue</h2>
+    <p>
+      Découvrez l’élégance intemporelle des Chaînes de Hanches, un bijou unique qui sublime chaque mouvement. 
+      Plus qu’un accessoire, elles incarnent simplicité, originalité et raffinement. 
+      Conçues pour toutes les occasions, elles révèlent votre style et offrent une expérience moderne et séduisante.
+    </p>
+  </section>
+
+  <!-- Produit -->
+  <section id="produit">
+    <h2>Nos Chaînes de Hanches</h2>
+    <div class="gallery">
+      <img src="chaine-or.jpg" alt="Chaîne en or">
+      <img src="chaine-argent.jpg" alt="Chaîne en argent">
+      <img src="chaine-perles.jpg" alt="Chaîne en perles">
+    </div>
+
+    <table>
+      <tr>
+        <th>Modèle</th>
+        <th>Matériau</th>
+        <th>Prix</th>
+      </tr>
+      <tr>
+        <td>Élégance Dorée</td>
+        <td>Or</td>
+        <td>150 €</td>
+      </tr>
+      <tr>
+        <td>Brillance Argentée</td>
+        <td>Argent</td>
+        <td>120 €</td>
+      </tr>
+      <tr>
+        <td>Perles Sublimes</td>
+        <td>Perles fines</td>
+        <td>100 €</td>
+      </tr>
+    </table>
+
+    <div class="reviews">
+      <p>⭐⭐⭐⭐⭐ “Magnifique, je me sens unique !”</p>
+      <p>⭐⭐⭐⭐⭐ “Un bijou discret mais impossible à ignorer.”</p>
+    </div>
+  </section>
+
+  <!-- À propos -->
+  <section id="apropos">
+    <h2>Notre histoire</h2>
+    <p>
+      Inspirées de traditions anciennes et modernisées pour un style contemporain, 
+      les Chaînes de Hanches incarnent authenticité et liberté. 
+      Elles apportent une touche de sophistication et racontent une histoire unique : la vôtre.
+    </p>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Restons en contact</h2>
+    <p>Envoyez-nous un message ou discutez directement via WhatsApp.</p>
+    <form>
+      <input type="text" name="nom" placeholder="Votre nom">
+      <input type="email" name="email" placeholder="Votre email">
+      <textarea name="message" placeholder="Votre message"></textarea>
+      <button type="submit">Envoyer</button>
+    </form>
+    <p><a href="https://wa.me/229XXXXXXXXX" class="cta">Discuter sur WhatsApp</a></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Chaînes de Hanches – Tous droits réservés</p>
+  </footer>
+
+</body>
+</html>
